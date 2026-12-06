@@ -4,7 +4,7 @@
 
  
 const poolAssets = {
-   generated: '2026-12-05',
+   generated: '2026-12-06',
    assets: [
       [ 'ETH', 'BNB' ],
       [ 'ETH', 'AVAX' ],
