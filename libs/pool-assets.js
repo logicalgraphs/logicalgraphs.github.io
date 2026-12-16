@@ -4,21 +4,21 @@
 
  
 const poolAssets = {
-   generated: '2026-12-14',
+   generated: '2026-12-16',
    assets: [
-      [ 'ETH', 'BNB' ],
-      [ 'ETH', 'AVAX' ],
-      [ 'BTC', 'BNB' ],
-      [ 'LTC', 'LINK' ],
-      [ 'BTC', 'ETH' ],
       [ 'ETH', 'USDC' ],
-      [ 'BNB', 'USDT' ],
-      [ 'BNB', 'LTC' ],
+      [ 'LTC', 'LINK' ],
+      [ 'ETH', 'AVAX' ],
+      [ 'BTC', 'USDC' ],
       [ 'BNB', 'LINK' ],
-      [ 'BTC', 'AVAX' ],
-      [ 'AVAX', 'USDC' ],
       [ 'BTC', 'DOGE' ],
-      [ 'BTC', 'USDC' ]
+      [ 'BTC', 'ETH' ],
+      [ 'BNB', 'USDT' ],
+      [ 'ETH', 'BNB' ],
+      [ 'BNB', 'LTC' ],
+      [ 'AVAX', 'USDC' ],
+      [ 'BTC', 'AVAX' ],
+      [ 'BTC', 'BNB' ]
       ]
 };
 
