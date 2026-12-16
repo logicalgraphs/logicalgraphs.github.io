@@ -1,53 +1,53 @@
 {
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "workflows": [
     {
       "name": "Quotes",
       "repo": "logicalgraphs/crypto-n-rust",
       "status": "success",
-      "ran_at": "2026-12-14T17:57:01Z"
+      "ran_at": "2026-12-15T22:03:07Z"
     },
     {
       "name": "Assets",
       "repo": "logicalgraphs/logicalgraphs.github.io",
-      "status": "success",
-      "ran_at": "2026-12-14T21:55:25Z"
+      "status": "failure",
+      "ran_at": "2026-12-16T00:53:09Z"
     },
     {
       "name": "Virtsz",
       "repo": "logicalgraphs/logicalgraphs.github.io",
       "status": "success",
-      "ran_at": "2026-12-14T20:03:07Z"
+      "ran_at": "2026-12-15T23:53:20Z"
     },
     {
       "name": "Dusk",
       "repo": "logicalgraphs/logicalgraphs.github.io",
-      "status": "success",
-      "ran_at": "2026-12-14T22:33:10Z"
+      "status": "failure",
+      "ran_at": "2026-12-16T01:07:55Z"
     },
     {
       "name": "Hwaet",
       "repo": "logicalgraphs/logicalgraphs.github.io",
       "status": "failure",
-      "ran_at": "2026-12-14T00:06:47Z"
+      "ran_at": "2026-12-15T05:38:25Z"
     },
     {
       "name": "Daily",
       "repo": "logicalgraphs/logicalgraphs.github.io",
-      "status": "success",
-      "ran_at": "2026-12-14T21:26:56Z"
+      "status": "failure",
+      "ran_at": "2026-12-16T00:39:05Z"
     },
     {
       "name": "Pools",
       "repo": "logicalgraphs/logicalgraphs.github.io",
       "status": "success",
-      "ran_at": "2026-12-14T23:30:03Z"
+      "ran_at": "2026-12-16T01:35:22Z"
     },
     {
       "name": "R.A.T.",
       "repo": "pivoteur/protocol",
       "status": "success",
-      "ran_at": "2026-12-14T16:06:11Z"
+      "ran_at": "2026-12-15T20:42:08Z"
     }
   ],
   "closed_issues": [
